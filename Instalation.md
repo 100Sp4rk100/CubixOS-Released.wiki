@@ -16,6 +16,8 @@ There will be two methods:
 
 3. Run `install-os.lua` then `SETUP.lua`  
 
+More informations about  [SETUP](#The-SETUP.lua)  
+
 4. To free up space (OPTIONAL):  
 `rm os-compiled`  
 `rm SETUP.lua`  
@@ -37,17 +39,20 @@ Import it into the advanced computer
 
 3. Move the `os/startup.lua` file to the root  
 
-4. Run `SETUP.lua`  
+4. Run `SETUP.lua` 
+
+More informations about  [SETUP](#The-SETUP.lua)  
 
 5. To free up space (OPTIONAL):  
 `rm SETUP.lua`  
 
 6. Finally, restart the computer
 
-## Le SETUP.lua  
+## The SETUP.lua
 
-Lors de son exécution, il va vous demander 2 mot de passe différents.  
-* Le premier sera pour vous connecter.  
-* Le deuxième sera pour vérifier si c'est bien un administrateur, lors des vérifications de la part de l'application `Admin Check:adminCheck.app`  
+When run, it will ask you for two different passwords.  
+* The first will be for you to log in.  
+* The second will be to verify if you are indeed an administrator, during the checks performed by the `Admin Check:adminCheck.app` application.
 
 <img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/SETUP%20example.png" alt="comparison between 1.0 and 2.0" width=500>
+
