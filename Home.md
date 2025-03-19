@@ -13,4 +13,4 @@ All features will be supported in CubixOS 2.0:
 
 ## **How do I install it ?**  
 
-Go to the [Installation section]( of the wiki
+Go to the [Installation section](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Instalation)
