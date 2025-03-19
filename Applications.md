@@ -14,19 +14,31 @@ Its main function is to verify if an action is indeed executed by the administra
 > `runApplication("adminCheck", "adminCheck", {functionToExecuteIfSuccessful})`  
 
 
-## **Explorer**
+## **Explorer**  
 
-Il permet de parcourir les fichiers et les ouvrir avec les bonnes applications.  
+It allows you to browse files and open them with the appropriate applications.  
 
 > `id : fileExplorer`  
 
-### Usage général  
+### General Usage  
 
-Lors de son ouverture vous vous retrouvez ici : 
+Upon opening, you will be here:  
 
-<img scr="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FEdefault.png" alt="File Explorer os/Home" width=500>  
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FEdefault.png" alt="File Explorer os/Home" width=500>  
+
+Here:  
+
+* `<=` allows you to go back in the path  
+* `Delete` deletes the selected file/folder  
+* `Rename` renames the selected file/folder  
+* `Move to` allows you to move the selected file/folder to another folder  
+To go back in the path, use `..`. You can only go back one folder at a time. There is no limit when moving forward in the directory tree.  
+* `Copy to` allows you to copy the selected file/folder to another folder  
+To copy to a path that moves back in the directory tree, it works the same as `Move to`  
+* `Name` allows you to create a file or folder  
+To create a folder, do not include an extension. Folder names do not support `.`!
 
 ### Called by another program  
 
 > `dofile("os/Process Management/launchApplication.lua")`  
-> `runApplication("fileExplorer", "fileExplorer")`  
+> `runApplication("fileExplorer", "fileExplorer")`
