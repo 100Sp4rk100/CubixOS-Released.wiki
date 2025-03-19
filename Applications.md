@@ -1,5 +1,8 @@
 # The different applications of the OS:  
 
+* [Admin Check](#Admin-Check)
+* [Explorer](#Explorer)
+
 ## **Admin Check**  
 
 Its main function is to verify if an action is indeed executed by the administrator.  
