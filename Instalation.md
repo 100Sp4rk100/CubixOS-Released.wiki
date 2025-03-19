@@ -1,5 +1,9 @@
 # How to install CubixOS
 
+Il faut savoir qu'il y aura 2 méthode :  
+* La plus simple (mais la plus longue) : [1ère méthode](#La-méthode-la-plus-simple)
+* La plus rapide (mais qui peut être plus complexe) : [2nd méthode](#La-méthode-la-plus-sûr)
+
 ## **La méthode la plus simple :**
 
 1. Téléchargez les fichiers : 
