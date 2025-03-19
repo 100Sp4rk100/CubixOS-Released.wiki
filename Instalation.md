@@ -43,3 +43,11 @@ Import it into the advanced computer
 `rm SETUP.lua`  
 
 6. Finally, restart the computer
+
+## Le SETUP.lua  
+
+Lors de son exécution, il va vous demander 2 mot de passe différents.  
+* Le premier sera pour vous connecter.  
+* Le deuxième sera pour vérifier si c'est bien un administrateur, lors des vérifications de la part de l'application `Admin Check:adminCheck.app`  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/SETUP%20example.png" alt="comparison between 1.0 and 2.0" width=500>
