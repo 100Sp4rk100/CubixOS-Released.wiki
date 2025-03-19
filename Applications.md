@@ -36,7 +36,17 @@ To go back in the path, use `..`. You can only go back one folder at a time. The
 * `Copy to` allows you to copy the selected file/folder to another folder  
 To copy to a path that moves back in the directory tree, it works the same as `Move to`  
 * `Name` allows you to create a file or folder  
-To create a folder, do not include an extension. Folder names do not support `.`!
+To create a folder, do not include an extension. Folder names do not support `.` !  
+
+
+To select a file or folder, right-click on it. Left-click allows you to open it.  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FErightClic.png" alt="File Explorer os/Home]" width=500>  
+
+An example of the `Applications` folder, which contains all the applications of the OS:  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FEappFolder.png" alt="File Explorer os/Home]" width=500>
+
 
 ### Called by another program  
 
