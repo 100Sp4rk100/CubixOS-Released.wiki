@@ -15,12 +15,12 @@ All features will be supported in CubixOS 2.0:
 * Ecoutez de la musique  
 * Faire des images/ les voir  
 * Lire des fichiers  
-* Partager/ voir un écran d'un autre ordinateur (voir la section INTERNET)  
-* Charger des sites web (voir la section INTERNET)  
+* Partager/ voir un écran d'un autre ordinateur (voir la section [Internet](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet)  
+* Charger des sites web (voir la section [Internet](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet) )  
 
 ### Comment l'utiliser ?
 
-Reportez-vous à la section USAGE
+Reportez-vous à la section [Usage](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Usage) 
 
 ## **How do I install it ?**  
 
