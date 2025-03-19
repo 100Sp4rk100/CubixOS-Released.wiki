@@ -1,45 +1,45 @@
 # How to install CubixOS
 
-Il faut savoir qu'il y aura 2 méthode :  
-* La plus simple (mais la plus longue) : [1ère méthode](#La-méthode-la-plus-simple)
-* La plus rapide (mais qui peut être plus complexe) : [2nd méthode](#La-méthode-la-plus-sûr)
+There will be two methods:  
+* The simplest (but the longest): [1st method](#The-simplest-method)  
+* The fastest (but it might be more complex): [2nd method](#The-safest-method)
 
-## **La méthode la plus simple :**
+## **The simplest method:**
 
-1. Téléchargez les fichiers : 
+1. Download the files:  
 > install-os.lua  
 > SETUP.lua  
 > os-compiled  
 
-2. Les importer sur un ordinateur avancé
-> Prenez les fichiers et faite glisser jusque dans la case de l'ordinateur (dans le jeu)  
+2. Import them onto an advanced computer:  
+> Take the files and drag them into the computer's case (in the game)  
 
-3. Exécutez `install-os.lua` puis `SETUP.lua`  
+3. Run `install-os.lua` then `SETUP.lua`  
 
-4. Pour libérer de l'espace (OPTIONEL) :  
+4. To free up space (OPTIONAL):  
 `rm os-compiled`  
 `rm SETUP.lua`  
 `rm install-os.lua`  
 
-5. Enfin, redémarrez l'ordinateur
+5. Finally, restart the computer
 
-En cas d'erreur lors de l'étape 3:
-> réessayer  
-> En cas de récidive passer a la [2nd méthode](#La-méthode-la-plus-sûr)
+If you encounter an error during step 3:  
+> Try again  
+> If it persists, switch to the [2nd method](#The-safest-method)
 
+## **The safest method:**
 
-## **La méthode la plus sûr :**
-1. Téléchargez le dossier `os` :  
-L'importer dans l'ordinateur avancé
+1. Download the `os` folder:  
+Import it into the advanced computer  
 
-2. Téléchargez le fichier : 
+2. Download the file:  
 > SETUP.lua  
 
-3. Déplacez le fichier `os/startup.lua` à la racine
+3. Move the `os/startup.lua` file to the root  
 
-4. Exécutez `SETUP.lua`
+4. Run `SETUP.lua`  
 
-5. Pour libérer de l'espace (OPTIONEL) :  
+5. To free up space (OPTIONAL):  
 `rm SETUP.lua`  
 
-6. Enfin, redémarrez l'ordinateur
+6. Finally, restart the computer
