@@ -16,7 +16,7 @@ There will be two methods:
 
 3. Run `install-os.lua` then `SETUP.lua`  
 
-More information about  [SETUP](#The-SETUP.lua)  
+More information about  [SETUP](#The-SETUP)  
 
 4. To free up space (OPTIONAL):  
 `rm os-compiled`  
@@ -41,14 +41,14 @@ Import it into the advanced computer
 
 4. Run `SETUP.lua` 
 
-More information about  [SETUP](#The-SETUP.lua)  
+More information about  [SETUP](#The-SETUP)  
 
 5. To free up space (OPTIONAL):  
 `rm SETUP.lua`  
 
 6. Finally, restart the computer
 
-## The SETUP.lua
+## The SETUP
 
 When run, it will ask you for two different passwords.  
 * The first will be for you to log in.  
