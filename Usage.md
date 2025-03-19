@@ -1,7 +1,7 @@
 # How to use CubixOS?
 
 We will present the general use of the OS here.  
-For usage within applications, please refer to [Applications]()
+For usage within applications, please refer to [Applications](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Applications)
 
 ## User Inputs  
 To type text, click on the input field. When you want to exit (when you are done typing), press `Enter`.
