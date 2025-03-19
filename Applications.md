@@ -54,4 +54,4 @@ An example of the `Applications` folder, which contains all the applications of 
 ### Called by another program  
 
 > `dofile("os/Process Management/launchApplication.lua")`  
-> `runApplication("fileExplorer", "fileExplorer")`
+> `runApplication("fileExplorer", "fileExplorer", {optional path to open at launch (default : os/Home)})`
