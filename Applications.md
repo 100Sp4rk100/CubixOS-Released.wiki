@@ -67,14 +67,35 @@ An example of the `Applications` folder, which contains all the applications of 
 
 ## **Image Viewer**  
 
-Elle permet de voir et éditer une image (.img)  
+It allows viewing and editing an image (.img).  
 
 > `id : imageViewer`
+
+### General Usage  
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/ImageVMain.png" width=500>  
+
+Here, use `Open` to open an existing image.  
+To create a new one, you need to make a new `.img` file and open it. Otherwise, you won't have the palette.  
+Here is an example of a system image being opened:  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/ImageVIO.png" width=500> 
+
+Here is an example of image creation and editing:  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/ImageVDrawing.png" width=500> 
+
+**NOTE**:  
+* You can use `a` to reload the image if it has been modified by a third-party program.  
+* During editing, the image is saved after each change.  
 
 ### Called by another program  
 
 > `dofile("os/Process Management/launchApplication.lua")`  
-> `runApplication("imageViewer", "imageViewer", {path of the image to open (optional)})` 
+> `runApplication("imageViewer", "imageViewer", {path of the image to open (optional)})`
+
 
 ## **Loading Screen**
 
