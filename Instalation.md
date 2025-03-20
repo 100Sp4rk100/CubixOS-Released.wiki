@@ -1,5 +1,7 @@
 # How to install CubixOS
 
+[File directory](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/CubixOS)
+
 There will be two methods:  
 * The simplest (but the longest): [1st method](#The-simplest-method)  
 * The fastest (but it might be more complex): [2nd method](#The-safest-method)
