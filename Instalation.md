@@ -18,6 +18,8 @@ There will be two methods:
 
 3. Run `install-os.lua` then `SETUP.lua`  
 
+It can take time
+
 More information about  [SETUP](#The-SETUP)  
 
 4. To free up space (OPTIONAL):  
