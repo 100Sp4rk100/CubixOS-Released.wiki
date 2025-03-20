@@ -19,6 +19,8 @@ Its main function is to verify if an action is indeed executed by the administra
 > No icon  
 > No specific action upon voluntary opening  
 
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/adminCheckMain.png" width=500>  
+
 ### Called by another program  
 
 > `dofile("os/Process Management/launchApplication.lua")`  
@@ -156,6 +158,19 @@ Here:
 
 
 ## **Popup**
+
+Its main function is to show a popup with a custom message to give an information  
+
+> `id : popup`  
+> No icon  
+> No specific action upon voluntary opening  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/popupMain.png" width=500>  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("popup", "popup", {message, custom sound path (optional)})`  
 
 
 ## **Screen Sharing**
