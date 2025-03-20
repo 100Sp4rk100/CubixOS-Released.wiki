@@ -114,8 +114,8 @@ Here:
 * `Load screen` starts loading the screen.  
 
 **NOTE**:  
-* You can see your IP (`Your IP: XXXXXXXXX`). This is required for Screen Sharing.  
-* Once `Load screen` is clicked, you won't be able to do anything until the computer receives an end-of-exchange signal from Screen Sharing (from the other computer). The only way out is to restart the computer.  
+* You can see your IP (`Your IP: XXXXXXXXX`). This is required for Screen Sharing  
+* Once `Load screen` is clicked, you won't be able to do anything until the computer receives an end-of-exchange signal from Screen Sharing (from the other computer). The only way out is to restart the computer  
 
 ### Called by another program  
 
@@ -123,8 +123,36 @@ Here:
 > `runApplication("loadingScreen", "loadingScreen", {no required arguments (leave empty)})`
 
 
-## **Settings**
+## **Settings**  
 
+This allows managing the computer: rebooting it, regenerating encryption keys, switching the IP from static to non-static, and configuring the IP.
+
+> `id : osSettings`
+
+### General Usage
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/osSettingsMain.png" width=500>  
+
+Here:  
+* `Regenerate Security Keys` regenerates the keys that encrypt your passwords/system data. This is necessary if you suspect a data breach.  
+* `Reboot` restarts the computer.  
+* `Ip Static` sets the IP as static. This means that at each reboot, it will remain the same. This is mandatory when using a domain name (`alt IP`).  
+* `Domain IP` should be filled in **ONLY** when you want this device to be managed.  
+* `Protocol` allows changing the internet protocol. It is not recommended to modify it.  
+* `Crypt` allows changing the internet encryption. It is not recommended to modify it.  
+* `Alt IP` allows defining a domain name.  
+
+**NOTE**:  
+* `Domain IP`, `Protocol`, `Crypt`, and `Alt IP` should be filled together if you use multiple parameters. For example, if you want both a `Domain IP` and an `Alt IP`, you need to fill in both fields. `Protocol` and `Crypt` have default values.  
+* More information on `Domain IP`, `Protocol`, `Crypt`, and `Alt IP` can be found in the [Internet](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet) section.  
+* You can see your IP (`Your IP: XXXXXXXXX`).  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("osSettings", "osSettings", {no required arguments (leave empty)})`
 
 
 ## **Popup**
