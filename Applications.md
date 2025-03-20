@@ -65,8 +65,16 @@ An example of the `Applications` folder, which contains all the applications of 
 > `runApplication("fileExplorer", "fileExplorer", {optional path to open at launch (default : os/Home)})`
 
 
-## **Image Viewer**
+## **Image Viewer**  
 
+Elle permet de voir et éditer une image (.img)  
+
+> `id : imageViewer`
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("imageViewer", "imageViewer", {path of the image to open (optional)})` 
 
 ## **Loading Screen**
 
