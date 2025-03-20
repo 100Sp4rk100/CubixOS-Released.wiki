@@ -88,8 +88,8 @@ Here is an example of image creation and editing:
 <img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/ImageVDrawing.png" width=500> 
 
 **NOTE**:  
-* You can use `a` to reload the image if it has been modified by a third-party program.  
-* During editing, the image is saved after each change.  
+* You can use `a` to reload the image if it has been modified by a third-party program  
+* During editing, the image is saved after each change  
 
 ### Called by another program  
 
@@ -97,8 +97,30 @@ Here is an example of image creation and editing:
 > `runApplication("imageViewer", "imageViewer", {path of the image to open (optional)})`
 
 
-## **Loading Screen**
+## **Loading Screen**  
 
+Cela permet de charger un écran partagé grâce à [Screen Sharing](#Screen-Sharing)  
+
+> `id : loadingScreen`  
+
+### General Usage  
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/loadingScreenMain.png" width=500>  
+
+Ici :  
+* `On screen`, si vous cliquez dessus affichera l'écran sur un moniteur positionné sur un des côtés de l'ordinateur
+* `Load screen` lance le chargement de l'écran
+
+**NOTE**:  
+* Vous pouvez voir votre IP (`Your ip : XXXXXXXXX`). Elle est requise pour Screen Sharing  
+* Une fois `Load screen` cliqué, vous ne pourrez plus rien faire tant que l'ordinateur n'aura pas reçu de signal de fin de la part de Screen Sharing (de l'autre ordinateur). Le seul moyen est de redémarrer l'ordinateur
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("loadingScreen", "loadingScreen", {pas d'arguments requis (laisser vide})`
 
 ## **Settings**
 
