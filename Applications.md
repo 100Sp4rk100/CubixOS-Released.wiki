@@ -55,3 +55,28 @@ An example of the `Applications` folder, which contains all the applications of 
 
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("fileExplorer", "fileExplorer", {optional path to open at launch (default : os/Home)})`
+
+
+## **Image Viewer**
+
+
+## **Loading Screen**
+
+
+## **Settings**
+
+
+
+## **Popup**
+
+
+## **Screen Sharing**
+
+
+## **Sound Player**
+
+
+## **Text Viewer**
+
+
+## **Web**
