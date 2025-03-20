@@ -57,3 +57,5 @@ When run, it will ask you for two different passwords.
 * The second will be to verify if you are indeed an administrator, during the checks performed by the `Admin Check:adminCheck.app` application.
 
 <img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/SETUP%20example.png" alt="comparison between 1.0 and 2.0" width=500>
+
+Congratulation ! You can go in [Usage section](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Usage) !
