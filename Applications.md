@@ -2,6 +2,14 @@
 
 * [Admin Check](#Admin-Check)
 * [Explorer](#Explorer)
+* [Image Viewer](#Image-Viewer)
+* [Loading Screen](#Loading-Screen)
+* [Settings](#Settings)
+* [Popup](#Popup)
+* [Screen Sharing](#Screen-Sharing)
+* [Sound Player](#Sound-Player)
+* [Text Viewer](#Text-Viewer)
+* [Web](#Web)
 
 ## **Admin Check**  
 
