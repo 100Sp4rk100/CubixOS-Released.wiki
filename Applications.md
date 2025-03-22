@@ -92,6 +92,7 @@ Here is an example of image creation and editing:
 **NOTE**:  
 * You can use `a` to reload the image if it has been modified by a third-party program  
 * During editing, the image is saved after each change  
+* You can open the file directly from the explorer without going through `Open`  
 
 ### Called by another program  
 
@@ -210,6 +211,33 @@ Here are two examples with different target IPs:
 
 
 ## **Sound Player**
+
+This application allows you to play audio files (in `.dfpwm`).
+
+> `id : soundPlayer`
+
+### General Usage
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/soundPlayerBase.png" width=500>  
+
+Here:  
+* `Play/Stop` allows you to start or stop the audio (stopping may take some time).  
+* `Open` lets you open an audio file.  
+
+**NOTE**:  
+* You can open the file directly from the explorer without going through `Open`.  
+* You can see your file directory.  
+
+### How to get an audio file in `.dfpwm`?
+
+Use this [website](https://music.madefor.cc/) to convert your file.  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("soundPlayer", "soundPlayer", {directory of file to open (optional)})`  
 
 
 ## **Text Viewer**
