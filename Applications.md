@@ -175,6 +175,39 @@ Its main function is to show a popup with a custom message to give an informatio
 
 ## **Screen Sharing**
 
+This allows sharing your screen with a person using [Loading Screen](#Loading-Screen).
+
+> `id : screensharing`
+
+### General Usage
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/screensharingBase.png" width=500>  
+
+Here:  
+* `Sharing screen` starts or stops the screen sharing.  
+* `Set` defines the target IP (the `Your IP` part from `Loading Screen`).  
+
+Here are two examples with different target IPs:  
+
+* With a standard IP:  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/screensharingEx1.png" width=500>  
+
+* With a managed IP:  
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/screensharingEx2.png" width=500>  
+
+**NOTE**:  
+* You cannot share your home screen.  
+* You can see your IP (`Your IP: XXXXXXXXX`).  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("screensharing", "screensharing", {no required arguments (leave empty)})`
+
 
 ## **Sound Player**
 
