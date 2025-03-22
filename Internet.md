@@ -24,7 +24,7 @@ Let's look at an image for better understanding:
 
 Here, we can see two rectangles: one red and one blue. They represent the protocols. The red one uses the `internet` protocol, while the blue one uses `example`. All computers within the same rectangle share the same protocol. As we can see, computers with different protocols cannot communicate with each other.  
 We can also observe that not all computers have the same encryption. This means that computers with different encryption settings cannot communicate with each other.  
-
+Each computer has its own IP address.  
 
 ***
 
