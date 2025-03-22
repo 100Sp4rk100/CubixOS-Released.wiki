@@ -8,27 +8,36 @@ Here we will go over the presentation of the integrated internet system in Cubix
 * [Domain IP](#Domain-IP)  
 * [Alternative IP](#Alternative-IP)  
 
+***
 
 ## General Presentation  
 
-Le système d'internet permet de faire communiquer des ordinateurs. Ils peuvent échanger des fichiers et des données.  
-Ce système repose sur 3 éléments principeux :  
-* l'`IP`, qui permet d'identifier l'ordinateur sur le réseau  
-* Le `protocol`, qui définit un réseau internet globale  
-* l'`encryption`, qui permet de chiffrer les commuications  
+The internet system allows computers to communicate. They can exchange files and data.  
+This system is based on three main elements:  
+* The `IP`, which identifies the computer on the network  
+* The `protocol`, which defines a global internet network  
+* The `encryption`, which secures communications  
 
-Regardons une image pour y voir plus clair :  
+Let's look at an image for better understanding:  
 
-<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/InternetExampleCryptProtocolIP.png" alt="example" width=800>
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/InternetExampleCryptProtocolIP.png" alt="example" width=800>  
 
+Here, we can see two rectangles: one red and one blue. They represent the protocols. The red one uses the `internet` protocol, while the blue one uses `example`. All computers within the same rectangle share the same protocol. As we can see, computers with different protocols cannot communicate with each other.  
+We can also observe that not all computers have the same encryption. This means that computers with different encryption settings cannot communicate with each other.  
+
+
+***
 
 ## Protocol  
 
+***
 
 ## Encryption  
 
+***
 
 ## Domain IP  
 
+***
 
 ## Alternative IP  
