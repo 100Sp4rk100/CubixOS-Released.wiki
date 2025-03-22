@@ -268,3 +268,49 @@ Here:
 
 
 ## **Web**
+
+This application allows you to load websites hosted on other computers (see the [internet](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet) section).
+
+> `id : web`
+
+### General Usage
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/webBase.png" width=500>  
+
+Here:  
+* `Search bar` is the text field where you enter the IP and the site to open.  
+* `Search` launches the search.  
+
+**NOTE**:  
+* You can see your IP (`Your IP: XXXXXXXXX`).  
+
+### What should be entered in the Search bar?  
+
+Simply:  
+* The IP address.  
+* The site name.  
+* The site file.  
+
+All separated by `/`.  
+
+**NOTE**:  
+* The IP can be a standard, managed, or alt-IP type (426752156, 428434521:402, example.web1).  
+* The site name corresponds to the folder in `host` (on the server side).  
+* The file name should not include `.wb`.  
+* The site name represents the file path, so it can contain `/`.  
+  For example: `426752156/exampleSite/website1/page3/index`.  
+  Here:  
+  * `426752156` is the IP address.  
+  * `exampleSite/website1/page3` is the file path (the site name).  
+  * `index` is the file name.  
+
+Here is an example image:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/webEx.png" width=500>  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("web", "web", {no required arguments (leave empty)})`  
