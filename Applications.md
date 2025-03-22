@@ -11,6 +11,8 @@
 * [Text Viewer](#Text-Viewer)
 * [Web](#Web)
 
+***
+
 ## **Admin Check**  
 
 Its main function is to verify if an action is indeed executed by the administrator.  
@@ -26,6 +28,7 @@ Its main function is to verify if an action is indeed executed by the administra
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("adminCheck", "adminCheck", {functionToExecuteIfSuccessful})`  
 
+***
 
 ## **Explorer**  
 
@@ -54,7 +57,7 @@ To create a folder, do not include an extension. Folder names do not support `.`
 
 To select a file or folder, right-click on it. Left-click allows you to open it.  
 
-<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FErightClic.png" alt="File Explorer os/Home]" width=500>  
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/FErightClic.png" width=500>  
 
 An example of the `Applications` folder, which contains all the applications of the OS:  
 
@@ -66,6 +69,7 @@ An example of the `Applications` folder, which contains all the applications of 
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("fileExplorer", "fileExplorer", {optional path to open at launch (default : os/Home)})`
 
+***
 
 ## **Image Viewer**  
 
@@ -99,6 +103,7 @@ Here is an example of image creation and editing:
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("imageViewer", "imageViewer", {path of the image to open (optional)})`
 
+***
 
 ## **Loading Screen**  
 
@@ -125,6 +130,7 @@ Here:
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("loadingScreen", "loadingScreen", {no required arguments (leave empty)})`
 
+***
 
 ## **Settings**  
 
@@ -157,6 +163,7 @@ Here:
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("osSettings", "osSettings", {no required arguments (leave empty)})`
 
+***
 
 ## **Popup**
 
@@ -173,6 +180,7 @@ Its main function is to show a popup with a custom message to give an informatio
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("popup", "popup", {message, custom sound path (optional)})`  
 
+***
 
 ## **Screen Sharing**
 
@@ -209,6 +217,7 @@ Here are two examples with different target IPs:
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("screensharing", "screensharing", {no required arguments (leave empty)})`
 
+***
 
 ## **Sound Player**
 
@@ -239,6 +248,7 @@ Use this [website](https://music.madefor.cc/) to convert your file.
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("soundPlayer", "soundPlayer", {directory of file to open (optional)})`  
 
+***
 
 ## **Text Viewer**
 
@@ -266,6 +276,7 @@ Here:
 > `dofile("os/Process Management/launchApplication.lua")`  
 > `runApplication("textViewer", "textViewer", {directory of file to open (optional)})`  
 
+***
 
 ## **Web**
 
