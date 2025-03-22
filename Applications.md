@@ -242,5 +242,29 @@ Use this [website](https://music.madefor.cc/) to convert your file.
 
 ## **Text Viewer**
 
+This application allows you to read all text files (dat, txt, inf, ...).
+
+> `id : textViewer`
+
+### General Usage
+
+Upon opening, you will be here:
+
+<img src="https://github.com/100Sp4rk100/CubixOS-Released/blob/main/Images/textViewerBase.png" width=500>  
+
+Here:  
+* `Open` allows you to open a file.  
+* The purple arrows allow you to move left and right (like the horizontal scroll bar in a real text editor).  
+* The blue arrows allow you to move up and down (like the vertical scroll bar in a real text editor).  
+
+**NOTE**:  
+* You can open the file directly from the explorer without going through `Open`.  
+* You can see your file directory.  
+
+### Called by another program  
+
+> `dofile("os/Process Management/launchApplication.lua")`  
+> `runApplication("textViewer", "textViewer", {directory of file to open (optional)})`  
+
 
 ## **Web**
