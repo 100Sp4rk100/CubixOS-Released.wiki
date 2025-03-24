@@ -1,38 +1,51 @@
-# Explicaction de l'instalation des différents serveur possibles.  
-Il y a 3 serveurs :  
-* Le [serveur pour les alt-ip](#SETUP-Alt-IP-server)  
-* le [serveur pour la gestion de domaine](#SETUP-Domain-Gestion-server)  
-* le [serveur web](#SETUP-Web-server)  
+# Explanation of the installation of the different possible servers.  
+There are 3 servers:  
+* The [server for alt-ip](#SETUP-Alt-IP-server)  
+* The [server for domain management](#SETUP-Domain-Gestion-server)  
+* The [web server](#SETUP-Web-server)  
 
 ## SETUP [Alt-IP](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet#Alternative-IP) server  
 
-Tout d'abord, il faut télécharger les fichiers suivant [ici](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/alt-ip%20server) :  
-> `SETUP.lua`  
-> `server-compiled`  
-> `startup.lua`  
+First, download the following files [here](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/alt-ip%20server):  
+> SETUP.lua  
+> server-compiled  
+> startup.lua  
 
-Téléchargez aussi `decompiler.lua` [ici](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/useful%20resources)  
+Also download decompiler.lua [here](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/useful%20resources)  
 
-Importez les 4 fichiers dans l'ordinateur de la même façon qu'[ici](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Instalation)  
+Import the 4 files into the computer the same way as [here](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Instalation)  
 
-* Lancez `decompiler.lua` et entrez `server-compiled` lorsqu'il vous le demande.  
-* Attendez qu'il vous signal la fin de la décompilation.  
-* Lancez `SETUP.lua`  
-* Vous pouvez supprimer `SETUP.lua`, `server-compiled`, et `decompiler.lua`.  
-* Redémarez votre ordinateur  
-* Et voilà !  
+* Run decompiler.lua and enter server-compiled when prompted.  
+* Wait for it to notify you when the decompilation is complete.  
+* Run SETUP.lua  
+* You can delete SETUP.lua, server-compiled, and decompiler.lua.  
+* Restart your computer  
+* And that's it!  
 
-**Comment configurer le serveur et ajouter des alt-ip ?**  
+**How to configure the server and add alt-ips?**  
 
-Rendez vous dans `server/config` et vous trouverez `config.dat` et `domain.dat`.  
+Go to server/config and you will find config.dat and domain.dat.  
 
-1. Dans `config.dat` vous pouvez définir le protocole à utiliser et le cryptage.  
-Les deux sont optionnels, mais si vous voulez changer ajouter cela dans `config.dat` :  
+1. In config.dat you can set the protocol to use and encryption.  
+Both are optional, but if you want to change, add this to config.dat:  
 
-```lua
+```
 protocol=example
 crypt=ztfdzehygvfhq
+```  
+
+Only put the element you want to change. You can of course change example or ztfdzehygvfhq to other values.
+
+2. In `domain.dat` to add an alt-ip, add `IP=alt-ip` each time in the file.  
+You can define as many as you want (but only one per line!). For example:  
+
 ```
+423285631=example.IPclassic.1
+235752103=example.IPclassic.2
+364201320:852=example.IPdomain.1
+913264512:413=example.IPdomain.2
+853135455=example.2
+```  
 
 ***
 
