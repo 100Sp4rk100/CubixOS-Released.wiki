@@ -31,27 +31,44 @@ Each computer has its own IP address.
 
 ## Protocol  
 
-Le protocole définit, comme vue plus haut, un ensemble d'ordinateurs. Lorsque vous le définissez pas, il aura une valeur par défaut : `internet`.  
-Si vous le changez, pensez à le définir sur tout vos ordinateurs concernés.  
-Dans réglages sir vous laisser sa case vide, cela prendra la valeur par défaut.  
+The protocol defines, as seen earlier, a set of computers. If you do not define it, it will have a default value: `internet`.  
+If you change it, make sure to set it on all your relevant computers.  
+In the settings, if you leave its field empty, it will take the default value.  
 
-**Pourquoi le changer ?**  
-Cela peut servir pour isoler votre réseau des autres joueurs. Couplé avec [Encryption](#Encryption), il offre une véritable sécurité.  
+**Why change it?**  
+It can be used to isolate your network from other players. Combined with [Encryption](#Encryption), it offers true security.  
 
-***
+***  
 
 ## Encryption  
 
-***
+Encryption allows your communications to be encrypted so that they can only be decoded by computers using the same key.  
+It is defined as a key and has a default value. The default value is: `qegrfuyesqdjkqdbhusbvfcujqkloqudzogcvbsqhbfiuqezsch`.  
+In the settings, if no key is set, it will default to this value.  
+If you change it, make sure to define it on all your relevant computers.  
+
+**Why change it?**  
+It can be used to isolate your network from other players. Combined with [Protocol](#Protocol), it offers true security.  
+
+***  
 
 ## Domain IP  
 
-***
+The domain IP is different. It allows defining a computer that will act as a relay between communications. You will then be able to set up a whitelist and a blacklist on the server side to filter IPs. More information [here](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet-Server-Instalation). This provides an additional layer of protection.  
+It has no default value. Leave it empty if you do not need it. If you do need it, enter the IP of the relay server. This will assign you an IP in the format `SERVER_IP:NUM`, where `NUM` will always be between **100** and **999**.  
+
+***  
 
 ## Alternative IP  
 
-***
+The alternative IP allows replacing a numeric IP with a text-based one. It must contain at least one `.`. You can set as many as you like. For this to work, a server must manage these alternative IPs. More information [here](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet-Server-Instalation).  
+If you do not wish to use it, leave the field empty. Note that a static IP is required for this to function properly!  
+
+***  
 
 ## Usage  
 
-```InternetProtocol:new(protocol, domainIp, crypt, altIP)```
+The definition order is important! It is structured as follows:  
+`InternetProtocol:new(protocol, domainIp, crypt, altIP)`  
+
+For more information, see [modules](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Modules).  
