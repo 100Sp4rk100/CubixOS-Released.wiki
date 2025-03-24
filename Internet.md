@@ -7,6 +7,7 @@ Here we will go over the presentation of the integrated internet system in Cubix
 * [Encryption](#Encryption)  
 * [Domain IP](#Domain-IP)  
 * [Alternative IP](#Alternative-IP)  
+* [Usage](#Usage)
 
 ***
 
@@ -30,6 +31,13 @@ Each computer has its own IP address.
 
 ## Protocol  
 
+Le protocole définit, comme vue plus haut, un ensemble d'ordinateurs. Lorsque vous le définissez pas, il aura une valeur par défaut : `internet`.  
+Si vous le changez, pensez à le définir sur tout vos ordinateurs concernés.  
+Dans réglages sir vous laisser sa case vide, cela prendra la valeur par défaut.  
+
+**Pourquoi le changer ?**  
+Cela peut servir pour isoler votre réseau des autres joueurs. Couplé avec [Encryption](#Encryption), il offre une véritable sécurité.  
+
 ***
 
 ## Encryption  
@@ -41,3 +49,9 @@ Each computer has its own IP address.
 ***
 
 ## Alternative IP  
+
+***
+
+## Usage  
+
+```InternetProtocol:new(protocol, domainIp, crypt, altIP)```
