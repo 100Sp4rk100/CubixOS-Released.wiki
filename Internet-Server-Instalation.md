@@ -113,6 +113,11 @@ hello.world
 
 Each time a parameter is changed, whether in `config.dat`,  `devices.dat`, `blacklist.dat` or `whitelist.dat` the server will need to be restarted after each change. 
 
+**`regenerateIP.lua`** is useful for regenerating the server's IP. Keep in mind that you will then need to change the domain IP on each client!  
+
+**Note:**  
+For more convenience, when configuring the client, consider setting its IP to static so that you don’t have to configure it on the server at each client startup!  
+
 ***
 
 ## SETUP Web server  
