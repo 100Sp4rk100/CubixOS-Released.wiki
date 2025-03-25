@@ -7,6 +7,8 @@ There are 3 servers:
 **Keep in mind that you can also import the respective server folders instead of using the compiled file!**  
 This will work the same way as installing the OS. In that case, do not forget `SETUP.lua` and `startup.lua`.  
 
+**Note that there may still be bugs if you combine the functions of different servers together. I am working on fixing them. Everything should work fine between [server for alt-ip](#SETUP-Alt-IP-server) and [web server](#SETUP-Web-server).**  
+
 ## SETUP [Alt-IP](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet#Alternative-IP) server  
 
 First, download the following files [here](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/alt-ip%20server):  
