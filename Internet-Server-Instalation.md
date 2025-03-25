@@ -53,6 +53,66 @@ Each time a parameter is changed, whether in `config.dat` or `domain.dat`, the s
 
 ## SETUP [Domain Gestion](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Internet#Domain-IP) server  
 
+First, download the following files [here](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/Domain%20Server):  
+> `SETUP.lua`  
+> `server-compiled`  
+> `startup.lua`  
+> `regenerateIP.lua`  
+
+Also download `decompiler.lua` [here](https://github.com/100Sp4rk100/CubixOS-Released/tree/main/useful%20resources)  
+
+Import the 4 files into the computer the same way as [here](https://github.com/100Sp4rk100/CubixOS-Released/wiki/Instalation)  
+
+* Run `decompiler.lua` and enter server-compiled when prompted.  
+* Wait for it to notify you when the decompilation is complete.  
+* Run `SETUP.lua`  
+* You can delete `SETUP.lua`, `server-compiled`, `regenerateIP.lua`, and `decompiler.lua`.  
+* Restart your computer  
+* And that's it!  
+
+**How to configure the server and add alt-ips?**  
+
+Go to `server/config` and you will find `config.dat`, `blacklist.dat`, `whitelist.dat` and `devices.dat`.  
+
+1. In `config.dat` you can set the protocol to use and encryption.  
+Both are optional, but if you want to change, add this to `config.dat`:  
+
+```
+protocol=example
+crypt=ztfdzehygvfhq
+```  
+
+Only put the element you want to change. You can of course change `example` or `ztfdzehygvfhq` to other values.
+
+2. In `devices.dat` to add a devices to the domain, add `NUM` each time in the file.  
+You can find `NUM` on the client IP : `DOMAIN_IP:NUM`
+You can define as many as you want (but only one per line!). For example:  
+
+```
+452
+123
+456
+455
+963
+```  
+
+3. In `blacklist.dat`, you can list the IPs or alt-IPs that you want to prevent managed clients from accessing.  
+Keep in mind that if the IPs you want to block are not static, this will not work properly! It is best to prioritize alt-IPs.  
+
+You can add as many IPs/alt-IPs as you want, but only one per line! For example:  
+
+```
+425103854
+846467456
+tuto.example
+hello.world
+874515121
+```
+
+4. `whitelist.dat` works exactly like `blacklist.dat`, but it allows restricting connections to clients only to the IPs/alt-IPs defined in `whitelist.dat`. Similarly, external computers will only be able to communicate if their IP/alt-IP is defined in `whitelist.dat`.  
+
+Each time a parameter is changed, whether in `config.dat`,  `devices.dat`, `blacklist.dat` or `whitelist.dat` the server will need to be restarted after each change. 
+
 ***
 
 ## SETUP Web server  
