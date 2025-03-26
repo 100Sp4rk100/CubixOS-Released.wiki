@@ -11,6 +11,10 @@ Chaque module se trouve dans un dossier présent dans `os/`. Nous pouvons citer 
 * `Security Management`  
 * `User Interface`  
 
+## Device Management  
+
+### `./keyboard.lua`
+
 # Les modules des différents serveurs.  
 
 Ils sont tous très similaire à ceux de l'os.  
