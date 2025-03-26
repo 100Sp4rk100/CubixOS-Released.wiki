@@ -43,20 +43,35 @@ L'objectif de `detectMouse` est de retourner la position de la souris lorsque l'
 
 Voyons à présent `Screen Event.lua` :  
 
+***
 
 ## File System Management  
 
+***
+
 ## Kernel  
+
+***
 
 ## Libraries  
 
+***
+
 ## Network Management  
+
+***
 
 ## Process Management  
 
+***
+
 ## Security Management  
 
+***
+
 ## User Interface  
+
+***
 
 # Les modules des différents serveurs.  
 
