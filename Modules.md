@@ -12,8 +12,26 @@ Chaque module se trouve dans un dossier présent dans `os/`. Nous pouvons citer 
 * `User Interface`  
 
 ## Device Management  
+### `./Keyboard/`  
 
-### `./keyboard.lua`
+Ici, nous trouvons [keyboard.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Keyboard/keyboard.lua)  
+
+Nous pouvons observer 2 fonctions :  
+
+1. [getKeyboardCaractere](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Keyboard/keyboard.lua#L9)  
+
+**`getKeyboardCaractere`** permet de retourner la touche du clavier cliquée. Notez que pour les touches suivantes, une chaine différentes est retourné :  
+* `keys.enter` : `\n`  
+* `keys.tab` : `\t`  
+* `keys.backspace` : `%%`  
+
+Au cas où l'évènement attendu n'es ni de type `key` ou `char`, alors la fonction retourne `§§§`.  
+
+2. [getCorrespondanceKey](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Keyboard/keyboard.lua#L32)  
+
+**`getCorrespondanceKey`** fonctionne comme `getKeyboardCaractere`, mais ne retournera que la touche correspondante qui possède une valeur spécial (comme expliquer dans le point du dessus). Si la correspondance est nul, cela retournera `§§§`. Le paramètre attendue doit être une clef.  
+
+### `./Screen/`  
 
 # Les modules des différents serveurs.  
 
