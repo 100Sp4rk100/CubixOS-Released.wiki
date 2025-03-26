@@ -3,7 +3,6 @@
 Chaque module se trouve dans un dossier présent dans `os/`. Nous pouvons citer :  
 * `Device Management`  
 * `File System Management`  
-* `File System Management`  
 * `Kernel`  
 * `Libraries`  
 * `Network Management`  
@@ -32,6 +31,32 @@ Au cas où l'évènement attendu n'es ni de type `key` ou `char`, alors la fonct
 **`getCorrespondanceKey`** fonctionne comme `getKeyboardCaractere`, mais ne retournera que la touche correspondante qui possède une valeur spécial (comme expliquer dans le point du dessus). Si la correspondance est nul, cela retournera `§§§`. Le paramètre attendue doit être une clef.  
 
 ### `./Screen/`  
+
+Ici, nous trouvons [Mouse Position.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua) et [Screen Event.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua).  
+
+Nous commencerons par `Mouse Position.lua` :  
+
+Dans ce fichier il n'y a qu'une seule fonction : [detectMouse](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua#L1).  
+L'objectif de `detectMouse` est de retourner la position de la souris lorsque l'utilisateur fait glisser la souris en cliquant. Il y a deux cas possibles : 
+* l'évènement est de type `mouse_drag`. Alors la fonction vous retournera `true`, `x`, `y`  
+* l'évènement n'est pas de type `mouse_drag`. Alors la fonction vous retournera `false`  
+
+Voyons à présent `Screen Event.lua` :  
+
+
+## File System Management  
+
+## Kernel  
+
+## Libraries  
+
+## Network Management  
+
+## Process Management  
+
+## Security Management  
+
+## User Interface  
 
 # Les modules des différents serveurs.  
 
