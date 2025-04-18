@@ -1,6 +1,6 @@
-# Les différents modules de l'os.  
+# The different OS modules.
 
-Chaque module se trouve dans un dossier présent dans `os/`. Nous pouvons citer :  
+Each module is located in a folder inside `os/`. We can list:  
 * `Device Management`  
 * `File System Management`  
 * `Kernel`  
@@ -13,58 +13,58 @@ Chaque module se trouve dans un dossier présent dans `os/`. Nous pouvons citer 
 ## Device Management  
 ### `./Keyboard/`  
 
-Ici, nous trouvons [keyboard.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Keyboard/keyboard.lua)  
+Here we find [keyboard.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Keyboard/keyboard.lua)  
 
-Nous pouvons observer 2 fonctions :  
+We can observe 2 functions:  
 
 1. [getKeyboardCaractere](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Keyboard/keyboard.lua#L9)  
 
-**`getKeyboardCaractere`** permet de retourner la touche du clavier cliquée. Notez que pour les touches suivantes, une chaine différentes est retourné :  
+**`getKeyboardCaractere`** returns the key that was pressed. Note that for the following keys, a different string is returned:  
 * `keys.enter` : `\n`  
 * `keys.tab` : `\t`  
 * `keys.backspace` : `%%`  
 
-Au cas où l'évènement attendu n'es ni de type `key` ou `char`, alors la fonction retourne `§§§`.  
+If the expected event is neither of type `key` nor `char`, the function returns `§§§`.  
 
 2. [getCorrespondanceKey](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Keyboard/keyboard.lua#L32)  
 
-**`getCorrespondanceKey`** fonctionne comme `getKeyboardCaractere`, mais ne retournera que la touche correspondante qui possède une valeur spécial (comme expliquer dans le point du dessus). Si la correspondance est nul, cela retournera `§§§`. Le paramètre attendue doit être une clef.  
+**`getCorrespondanceKey`** works like `getKeyboardCaractere`, but only returns the key that has a special value (as explained above). If there is no match, it returns `§§§`. The expected parameter must be a key.  
 
 ### `./Screen/`  
 
-Ici, nous trouvons [Mouse Position.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua) et [Screen Event.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua).  
+Here we find [Mouse Position.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua) and [Screen Event.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua).  
 
-Nous commencerons par `Mouse Position.lua` :  
+Let's start with `Mouse Position.lua`:  
 
-Dans ce fichier il n'y a qu'une seule fonction : [detectMouse](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua#L1).  
-L'objectif de `detectMouse` est de retourner la position de la souris lorsque l'utilisateur fait glisser la souris en cliquant. Il y a deux cas possibles : 
-* l'évènement est de type `mouse_drag`. Alors la fonction vous retournera `true`, `x`, `y`  
-* l'évènement n'est pas de type `mouse_drag`. Alors la fonction vous retournera `false`  
+This file has only one function: [detectMouse](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Mouse%20Position.lua#L1).  
+The purpose of `detectMouse` is to return the mouse position when the user drags the mouse while clicking. There are two possible cases:  
+* the event is of type `mouse_drag`. Then the function will return `true`, `x`, `y`  
+* the event is not of type `mouse_drag`. Then the function will return `false`  
 
-Voyons à présent `Screen Event.lua` :  
+Now let's look at `Screen Event.lua`:  
 
-Dans ce fichier il y a deux fonctions :  
+This file contains two functions:  
 
 1. [detectScreenClics](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua#L4)  
-`detectScreenClics` permet de détecter les entrée utilisateurs.  
+`detectScreenClics` is used to detect user inputs.  
 
-Si l'entrée est de type `mouse_click`, alors la fonction retournera :  
+If the input is of type `mouse_click`, the function will return:  
 * `"clic"`  
 * `x`  
 * `y`  
 * `mouse button`  
 
-Si l'entrée est de type `char`, alors la fonction retournera :  
+If the input is of type `char`, the function will return:  
 * `"key"`  
 * `key selected`  
 
-Sinon, la fonction retournera false.  
+Otherwise, the function will return false.  
 
-Notez que la fonction ne s'arrêtera seulement lors d'une action d'un utilisateur.  
+Note that the function will only stop upon a user's action.  
 
 2. [isClickInArea](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua#L24)  
 
-`isClickInArea` permet de savoir si un clic en `(clickX, clickY)` se trouve bien dans un rectangle `(x1, y1, x2, y2)`. La fonction renvoie donc `true` ou `false`.  
+`isClickInArea` checks whether a click at `(clickX, clickY)` is within a rectangle `(x1, y1, x2, y2)`. The function returns either `true` or `false`.  
 
 ***
 
@@ -96,6 +96,6 @@ Notez que la fonction ne s'arrêtera seulement lors d'une action d'un utilisateu
 
 ***
 
-# Les modules des différents serveurs.  
+# The modules of the different servers.  
 
-Ils sont tous très similaire à ceux de l'os.  
+They are all very similar to those of the OS.  
