@@ -43,6 +43,29 @@ L'objectif de `detectMouse` est de retourner la position de la souris lorsque l'
 
 Voyons à présent `Screen Event.lua` :  
 
+Dans ce fichier il y a deux fonctions :  
+
+1. [detectScreenClics](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua#L4)  
+`detectScreenClics` permet de détecter les entrée utilisateurs.  
+
+Si l'entrée est de type `mouse_click`, alors la fonction retournera :  
+* `"clic"`  
+* `x`  
+* `y`  
+* `mouse button`  
+
+Si l'entrée est de type `char`, alors la fonction retournera :  
+* `"key"`  
+* `key selected`  
+
+Sinon, la fonction retournera false.  
+
+Notez que la fonction ne s'arrêtera seulement lors d'une action d'un utilisateur.  
+
+2. [isClickInArea](https://github.com/100Sp4rk100/CubixOS-Released/blob/d1fc84464edcff39e1fc980928818b5139563d18/CubixOS/os/Device%20Management/Screen/Screen%20Event.lua#L24)  
+
+`isClickInArea` permet de savoir si un clic en `(clickX, clickY)` se trouve bien dans un rectangle `(x1, y1, x2, y2)`. La fonction renvoie donc `true` ou `false`.  
+
 ***
 
 ## File System Management  
