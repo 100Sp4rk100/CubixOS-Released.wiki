@@ -69,6 +69,61 @@ Note that the function will only stop upon a user's action.
 ***
 
 ## File System Management  
+### ./Data System Management  
+Ici nous trouvons [Data System Management.lua](https://github.com/100Sp4rk100/CubixOS-Released/blob/main/CubixOS/os/File%20System%20Management/Data%20System%20Management/Data%20System%20Management.lua).  
+
+Nous allons trouver diverse fonction permettant d'obtenir des informations système.  
+
+1. `getSystemVar`  
+Cette fonction va récupérer une variable système stocker dans le fichier crypté `os/OS Data/Var/SystemVar.sys`. La fonction attend seulement le nom de la variable et vous retournera sa valeur si elle existe ou alors `nil`, le cas échéant.  
+
+Voici des exemple de variable système :  
+* `screencolor`  
+* `static-ip`  
+* `crypt-ip`  
+* `protocol-ip`  
+* `domain-ip`  
+* `ALT-IP`  
+
+2. [addSystemVar]()  
+Cette fonction permet d'ajouter une variable au système, qui sera crypté et stocker dans le fichier `os/OS Data/Var/SystemVar.sys`. La fonction attend le nom de la fonction ainsi qu'une valeur. Les deux sous forme de texte.  
+
+3. [changeSystemVar]()  
+Cette fonction permet de changer la valeur d'une variable système. Elle se trouve stocker de la même façon que pour les 2 fonctions précédentes. Les arguments attendus sont les même que pour `addSystemVar`.  
+
+4. [getSystemData]()  
+Les données système de type `DATA` ont un peu différentes de celle de type `VARIABLE`. En effet, les `DATA` sont un fichier identique a celui des données système pouvant contenir plusieurs variables. Le tout cryptés avec une clef choisi.  
+
+Cette fonction permet d'obtenir le contenue d'un fichier data a l'adresse : `os/OS Data/Data/**dataName**.sys`. Cette fonction attend le nom de la data ainsi que la clef de chiffrement. Les deux sous forme de texte. Un exemple de clef serai : `ezqguyfgerjfeshriogueshgiu`. La fonction retournera une liste de toute les variable sous la forme : `VAR_NAME=VALUE`.  
+
+5. [addSystemData]()  
+Cette fonction permet d'ajouter un ensemble de variable aux data. La fonction attend donc le nom de la data, sous forme de texte, l'ensemble de valeurs (de la forme `VAR_NAME=VALUE`, en chaine de caractère) stockées dans une liste ainsi que la clef (de même forme que pour `getSystemData`).  
+
+6. [changeSystemData]()  
+Cette fonction permet de changer toutes les valeurs stocker dans une data. Il faut donc fournir le nom de la data, toutes les valeurs et la clefs.  
+
+7. [getDataValue]()  
+Cette fonction fonctionne comme `getSystemVar` mais avec des data données. La fonction attend donc un ensemble de data et le nom d'une variable stocker dedans. Si elle est trouvée, la fonction retournera sa valeur. Le cas échéant, `nil`. 
+
+8. [getData]()  
+Cette fonction fonctionne comme `getSystemData` mais avec un chemin de stockage de données personnalisée et le fichier ne sera pas crypté.  
+
+9. [addData]()  
+Cette fonction fonctionne comme `addSystemData` mais avec un chemin de stockage de données personnalisée et le fichier ne sera pas crypté.  
+
+10. [changeData]()  
+Cette fonction fonctionne comme `changeSystemData` mais avec un chemin de stockage de données personnalisée et le fichier ne sera pas crypté.  
+
+### ./File Gestion  
+
+### ./Folder Gestion  
+
+### ./Global  
+
+### ./List  
+
+### ./String Gestion  
+
 
 ***
 
